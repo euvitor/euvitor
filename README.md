@@ -1,16 +1,25 @@
 <h1 align="center">Hey, I'm Vitor 👋</h1>
 
 <p align="center">
-  Full-Stack Developer · Systems Analysis Graduate · UI/UX Enthusiast <br>
-  <i>Passionate about building functional, scalable, and well-structured web products</i>
+  <b>Full-Stack Developer · Systems Analysis Graduate · UI/UX Enthusiast</b><br>
+  <i>Building modern, scalable web applications and integrating AI-driven development workflows.</i>
 </p>
 
 <p align="center">
-  <a href="mailto:vitor@euvitor.dev">
-    <img src="https://img.shields.io/badge/Email-0078D0?&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://euvitor.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://github.com/euvitor">
-    <img src="https://img.shields.io/badge/GitHub-181717?&logo=github&logoColor=white" alt="GitHub" />
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/euvitorsantos/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/euvitor_dev" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:vitor@euvitor.dev">
+    <img src="https://img.shields.io/badge/Email-0078D0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -19,27 +28,55 @@
 ## 🧑‍💻 About Me
 
 - 🎓 Degree in **Systems Analysis and Development** (Class of 2026)
-- 💼 Currently working as an **AI Instructor** for technical training projects
-- 🎨 Collaborating on a private multi-tenant ERP system, focusing on **Figma prototyping, user flows, and design-to-code handoffs**
-- 🛠️ Continuing to refine my full-stack skills by building tools with **React, TypeScript, and Supabase**
-- 🌱 Exploring modern web architectures and prompt engineering integration
+- 🌐 Explore my latest work and interactive demos on **[euvitor.dev](https://euvitor.dev)**
+- 💼 Working as an **AI Instructor** for technical training and AI adoption programs
+- ⚡ Building full-stack web products with **Next.js, React, TypeScript, and Supabase**
+- 🤖 Integrating **AI-first agentic workflows (Antigravity & Ollama)** to accelerate product delivery and local AI solutions
+- 🎨 Experienced in UI/UX: prototyping user flows, design systems, and design-to-code handoffs in **Figma**
 - 📍 Palmas, Tocantins — Brazil
-- 🚀 Open to opportunities in full-stack web development
+- 🚀 Open to collaborations and opportunities in full-stack engineering
 
 ---
 
-## 🚀 Technologies & Tools
+## 🛠️ Tech Stack & Tools
 
+### Frontend & Core
 <p align="left">
-  <img src="https://img.shields.io/badge/Figma-FF3EA2?&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-FFC300?&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-61DAF8?&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+</p>
+
+### Backend & Database
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" alt="Neon" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+</p>
+
+### AI, Design & Workflow
+<p align="left">
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" alt="Antigravity" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
 ---
@@ -47,23 +84,14 @@
 ## 📂 Featured Projects
 
 | Project | Description | Stack |
-|---|---|---|
-| [🚧 okbo 🚧](https://github.com/euvitor/okbo) | In progress... | React · TypeScript · Google Books API |
-| [📚 BookFinder](https://github.com/euvitor/bookfinder) | Search and explore books via external API | React · JavaScript · Google Books API |
-| [🗒️ MinimaList v2](https://github.com/euvitor/minimaList_v2) | Task manager with auth, CRUD operations and dark/light themes | React · TypeScript · Supabase |
-| [✅ ClassCheck](https://github.com/euvitor/classcheck) | Student attendance tracker for academic classes | React · Tailwind · Supabase |
+| :--- | :--- | :--- |
+| 📖 **[okbo](https://github.com/euvitor/okbo)** | Book curation and reading exploration platform with seamless external API integration. | React · TypeScript · Google Books API · Tailwind |
+| 📋 **[ClassCheck](https://github.com/euvitor/classcheck)** | Complete academic attendance tracking system designed for students and educators. | React · Tailwind CSS · Supabase · Auth |
+| 📝 **[MinimaList v2](https://github.com/euvitor/minimaList_v2)** | Clean, intuitive task manager featuring authentication, full CRUD operations, and theme switching. | React · TypeScript · Supabase |
+| 📚 **[BookFinder](https://github.com/euvitor/bookfinder)** | Search and explore books with a fluid and responsive interface. | React · JavaScript · Google Books API |
 
-***
-
-## 📊 GitHub Stats
+---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=euvitor&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=euvitor&layout=compact&theme=transparent&hide_border=true" />
-  <img src="https://streak-stats.demolab.com?user=euvitor&theme=transparent&hide_border=true&date_format=j%20M%5B%20Y%5D" />
+  <i>"Clean code is not written by following rules. It is written with care." — Robert C. Martin</i>
 </p>
-
-
-***
-
-_"Clean code is not written by following rules. It is written with care." — Robert C. Martin_
