@@ -96,11 +96,11 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| 🏠 **[Quanto Fica](https://github.com/euvitor/quanto-fica)** | Real estate financing simulator for SAC amortization and acquisition costs in Brazil. | Java 21 · Spring Boot · Angular 19 · PostgreSQL · Docker |
 | ⚡ **[QR Code Generator API](https://github.com/euvitor/qrcode-generator)** | REST API for generating QR Codes with automated cloud upload to Amazon S3, containerized via Docker. | Java 21 · Spring Boot · Docker · AWS S3 |
 | 📖 **[okbo](https://github.com/euvitor/okbo)** | Book curation and reading exploration platform with seamless external API integration. | React · TypeScript · Google Books API · Tailwind |
 | 📋 **[ClassCheck](https://github.com/euvitor/classcheck)** | Complete academic attendance tracking system designed for students and educators. | React · Tailwind CSS · Supabase · Auth |
 | 📝 **[MinimaList v2](https://github.com/euvitor/minimaList_v2)** | Clean, intuitive task manager featuring authentication, full CRUD operations, and theme switching. | React · TypeScript · Supabase |
-| 📚 **[BookFinder](https://github.com/euvitor/bookfinder)** | Search and explore books with a fluid and responsive interface. | React · JavaScript · Google Books API |
 
 ---
 
