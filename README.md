@@ -51,17 +51,6 @@
 
 ---
 
-### 📂 Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| 🏠 **[Quanto Fica](https://github.com/euvitor/quanto-fica)** | Real estate financing and consortium simulator supporting SAC, Price, CET, and IRR calculations in Brazil. | TypeScript · Drizzle ORM · Neon PostgreSQL · Better Auth · Zod |
-| 🪩 **[SkillEletrohits](https://github.com/euvitor/SkillEletrohits)** | Curated collection of custom AI agent skills and reusable prompts for software engineering workflows. | AI Agents · Prompt Engineering · Markdown |
-| 📖 **[okbo](https://github.com/euvitor/okbo)** · [Live](https://okbo.euvitor.dev) | Personal bookshelf and reading-session tracker integrated with external book metadata APIs. | React · TypeScript · Tailwind CSS · Radix UI · Supabase |
-| 📋 **[ClassCheck](https://github.com/euvitor/classcheck)** | Academic attendance and grading management system built for educators and students. | Next.js · Fastify · Drizzle ORM · PostgreSQL |
-
----
-
 <p align="center">
   <i>"Clean code is not written by following rules. It is written with care." — Robert C. Martin</i>
 </p>
