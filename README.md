@@ -1,4 +1,13 @@
-<h1 align="center">Hey, I'm Vitor 👋</h1>
+<p align="center">
+  <a href="https://euvitor.dev" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/18b4e4e3-54f4-4da0-bdac-f7d2b3f7fea4">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/01e9e389-a034-4975-bb20-435bd165be78">
+      <img alt="Vitor Santos — Acesse euvitor.dev" src="https://github.com/user-attachments/assets/01e9e389-a034-4975-bb20-435bd165be78" width="100%">
+    </picture>
+  </a>
+</p>
+
 
 <p align="center">
   <b>Full-Stack Developer · UI/UX & Product Design · AI Workflows</b><br>
@@ -7,19 +16,15 @@
 
 <p align="center">
   <a href="https://euvitor.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-FFFFE9?style=for-the-badge&logo=undertale&logoColor=C84031" alt="Portfolio" />
   </a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/euvitorsantos/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://x.com/euvitor_dev" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:vitor@euvitor.dev">
-    <img src="https://img.shields.io/badge/Email-0078D0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:contato@euvitor.dev">
+    <img src="https://img.shields.io/badge/contato@euvitor.dev-6259A6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
